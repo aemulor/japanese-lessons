@@ -1,0 +1,107 @@
+{
+  "lessons": [
+    {
+      "date": "2026-12-15",
+      "title": "Problem z kartą na stacji",
+      "tag": "Transport",
+      "intro": "Poproś o pomoc, gdy karta nie działa, i dowiedz się, gdzie ją doładować.",
+      "symbol": "駅",
+      "tasks": [
+        {
+          "title": "Przy bramce",
+          "instruction": "Przetłumacz na japoński. Skorzystaj z podpowiedzi.",
+          "bank": [
+            "カード",
+            "つかえません",
+            "チャージ",
+            "どこで"
+          ],
+          "bankLabel": "Podpowiedzi",
+          "items": [
+            {
+              "prompt": "Nie mogę użyć tej karty.",
+              "answers": [
+                "この カードが つかえません。",
+                "この カードは つかえません。",
+                "このカードをつかうことができません"
+              ],
+              "note": "つかえません to uprzejma forma przecząca od つかえます. Możesz też użyć つかうことが できません.",
+              "open": true
+            },
+            {
+              "prompt": "Gdzie mogę ją doładować?",
+              "answers": [
+                "どこで チャージできますか。",
+                "どこでチャージすることができますか",
+                "どこでカードにチャージできますか"
+              ],
+              "note": "どこで pyta o miejsce wykonania czynności. Rzecz, o której już rozmawiacie, można w odpowiedzi pominąć.",
+              "open": true
+            }
+          ]
+        },
+        {
+          "title": "Karta i pytanie do obsługi",
+          "instruction": "Użyj podanego czasownika w formie wskazanej w opisie.",
+          "items": [
+            {
+              "prompt": "きょうは この カードを ＿＿＿。",
+              "detail": "Dziś nie używam tej karty. Użyj つかいます w zwykłej formie ない.",
+              "jp": true,
+              "answers": [
+                "つかわない"
+              ],
+              "note": "W つかう końcówkę う zamieniamy na わ przed ない."
+            },
+            {
+              "prompt": "えきの ひとに ＿＿＿ ください。",
+              "detail": "Proszę zapytać pracownika stacji. Użyj ききます w formie て.",
+              "jp": true,
+              "answers": [
+                "きいて"
+              ],
+              "note": "きく kończy się na く, które w formie て daje tutaj いて."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Dwa słowa zapisz katakaną, a dwa odczyty — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Doładowanie” → katakana",
+              "answers": [
+                "チャージ"
+              ],
+              "note": "Małe ャ łączy się z チ. Kreska ー wydłuża samogłoskę w チャ."
+            },
+            {
+              "prompt": "„Bilet” (angielskie zapożyczenie) → katakana",
+              "answers": [
+                "チケット"
+              ],
+              "note": "Małe ッ w チケット podwaja następną spółgłoskę."
+            },
+            {
+              "prompt": "今（teraz）→ hiragana",
+              "jp": true,
+              "answers": [
+                "いま"
+              ],
+              "note": "Samodzielne 今 w znaczeniu „teraz” czytamy いま."
+            },
+            {
+              "prompt": "五分（pięć minut）→ hiragana",
+              "jp": true,
+              "answers": [
+                "ごふん"
+              ],
+              "note": "Przy pięciu minutach 分 czytamy ふん, nie ぷん."
+            }
+          ]
+        }
+      ],
+      "id": "lekcja-2026-12-15"
+    }
+  ]
+}
