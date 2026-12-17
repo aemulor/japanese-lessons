@@ -102,6 +102,105 @@
         }
       ],
       "id": "lekcja-2026-12-15"
+    },
+    {
+      "id": "lekcja-2026-12-17",
+      "date": "2026-12-17",
+      "tag": "Poczta",
+      "title": "Pocztówki do Polski",
+      "intro": "Kup dwa znaczki, zapytaj o skrzynkę i przygotuj pocztówki do wysłania.",
+      "symbol": "手",
+      "tasks": [
+        {
+          "title": "Przy okienku",
+          "instruction": "Uzupełnij dialog: kupujesz dwa znaczki i pytasz, gdzie jest skrzynka.",
+          "bank": [
+            "ポスト",
+            "にまい",
+            "きって"
+          ],
+          "items": [
+            {
+              "prompt": "ポーランドまでの ＿＿＿ を ＿＿＿ ください。",
+              "detail": "Wpisz oba uzupełnienia w kolejności, oddzielając je spacją.",
+              "jp": true,
+              "answers": [
+                "きって にまい"
+              ],
+              "note": "きって to znaczek. Płaskie przedmioty liczymy z ～まい, więc dwa to にまい."
+            },
+            {
+              "prompt": "すみません。＿＿＿ は どこですか。",
+              "detail": "Zapytaj, gdzie jest skrzynka pocztowa.",
+              "jp": true,
+              "answers": [
+                "ポスト"
+              ],
+              "note": "W tym kontekście ポスト oznacza skrzynkę pocztową."
+            }
+          ]
+        },
+        {
+          "title": "Przed wysłaniem",
+          "instruction": "Wstaw formę słownikową od おくります i formę て od かきます.",
+          "items": [
+            {
+              "prompt": "はがきを ＿＿＿ まえに、じゅうしょを かきます。",
+              "detail": "Przed wysłaniem pocztówki piszę adres.",
+              "jp": true,
+              "answers": [
+                "おくる"
+              ],
+              "note": "Przed まえに używamy formy słownikowej. おくります zmienia się w おくる."
+            },
+            {
+              "prompt": "ここに なまえを ＿＿＿ ください。",
+              "detail": "Proszę wpisać tutaj imię i nazwisko.",
+              "jp": true,
+              "answers": [
+                "かいて"
+              ],
+              "note": "W かく końcówka く zmienia się na いて w formie て."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Dwa słowa zapisz katakaną, a odczyty kanji hiraganą.",
+          "items": [
+            {
+              "prompt": "„Polska” → katakana",
+              "answers": [
+                "ポーランド"
+              ],
+              "note": "Kreska ー wydłuża samogłoskę po ポ."
+            },
+            {
+              "prompt": "„Skrzynka pocztowa” → katakana",
+              "answers": [
+                "ポスト"
+              ],
+              "note": "Kółeczko przy ホ zmienia je w ポ."
+            },
+            {
+              "prompt": "手紙（list）→ hiragana",
+              "jp": true,
+              "answers": [
+                "てがみ"
+              ],
+              "note": "W tym słowie かみ zmienia się w がみ: てがみ."
+            },
+            {
+              "prompt": "名前（imię）→ hiragana",
+              "jp": true,
+              "answers": [
+                "なまえ"
+              ],
+              "note": "Cały wyraz 名前 czytamy なまえ."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
