@@ -201,6 +201,103 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-18",
+      "date": "2026-12-18",
+      "tag": "Transport",
+      "title": "Parasol zostawiony w pociągu",
+      "intro": "Zgłoś zgubę na stacji i zrozum dwie krótkie prośby pracownika.",
+      "symbol": "☂",
+      "tasks": [
+        {
+          "title": "Zgłaszasz zgubę",
+          "instruction": "Powiedz po japońsku, co się stało, a potem odpowiedz na pytanie pracownika. Podpowiedź: わすれます — zapomnieć, zostawić przez zapomnienie.",
+          "items": [
+            {
+              "prompt": "Przepraszam, zostawiłam parasol w pociągu.",
+              "open": true,
+              "answers": [
+                "すみません、でんしゃに かさを わすれました。",
+                "でんしゃに かさを わすれました。",
+                "すみません、かさを でんしゃに わすれました。",
+                "かさを でんしゃに わすれました。"
+              ],
+              "note": "でんしゃに wskazuje, gdzie został parasol. わすれました to uprzejma forma przeszła."
+            },
+            {
+              "prompt": "どんな かさですか。",
+              "detail": "Odpowiedz: „To czarny parasol”.",
+              "jp": true,
+              "open": true,
+              "answers": [
+                "くろい かさです。"
+              ],
+              "note": "くろい to „czarny”. Przymiotnik stoi bezpośrednio przed かさ."
+            }
+          ]
+        },
+        {
+          "title": "Pracownik stacji prosi",
+          "instruction": "Uzupełnij każdą lukę samą formą czasownika podanego w nawiasie.",
+          "items": [
+            {
+              "prompt": "ここで すこし ＿＿＿ ください。",
+              "detail": "Proszę tu chwilę poczekać. まちます → forma て.",
+              "jp": true,
+              "answers": [
+                "まって"
+              ],
+              "note": "Czasownik まつ w formie て ma małe っ: まって."
+            },
+            {
+              "prompt": "ここには ＿＿＿ で ください。",
+              "detail": "Proszę tutaj nie wchodzić. はいります → forma ない.",
+              "jp": true,
+              "answers": [
+                "はいらない"
+              ],
+              "note": "W はいる końcowe る przechodzi w ら przed ない. Prośbę „proszę nie…” tworzy ないで ください."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji na stacji",
+          "instruction": "Zapisz pierwsze dwa słowa katakaną, a odczyty ostatnich dwóch — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Torba” (zapożyczenie z angielskiego) → katakana",
+              "answers": [
+                "バッグ"
+              ],
+              "note": "W バッグ małe ッ podwaja następną spółgłoskę."
+            },
+            {
+              "prompt": "„Peron” (krótka forma od プラットホーム) → katakana",
+              "answers": [
+                "ホーム"
+              ],
+              "note": "Kreska ー wydłuża samogłoskę po ホ."
+            },
+            {
+              "prompt": "電車（pociąg）→ hiragana",
+              "jp": true,
+              "answers": [
+                "でんしゃ"
+              ],
+              "note": "Małe ゃ tworzy z し dźwięk しゃ."
+            },
+            {
+              "prompt": "駅（stacja）→ hiragana",
+              "jp": true,
+              "answers": [
+                "えき"
+              ],
+              "note": "Samodzielne 駅 oznacza stację i czyta się えき."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
