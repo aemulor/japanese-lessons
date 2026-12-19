@@ -298,6 +298,76 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-19",
+      "date": "2026-12-19",
+      "tag": "Kawiarnia",
+      "title": "Kawa przed odjazdem",
+      "intro": "Zamów kawę i odczytaj krótką informację przy kasie. Powtórz liczenie filiżanek oraz formę て od „płacić”.",
+      "symbol": "☕",
+      "tasks": [
+        {
+          "title": "Zamówienie przy kasie",
+          "instruction": "Uzupełnij obie wypowiedzi jednym wyrazem. W pierwszej luce policz filiżanki, w drugiej użyj はらいます w formie て.",
+          "items": [
+            {
+              "prompt": "ホットコーヒーを ＿＿＿ おねがいします。",
+              "detail": "Poproś o jedną filiżankę gorącej kawy.",
+              "jp": true,
+              "answers": [
+                "いっぱい"
+              ],
+              "note": "Napoje w filiżankach liczymy z ～はい. Przy jednej filiżance wymawiamy いっぱい, z małym っ."
+            },
+            {
+              "prompt": "はい、ここで ＿＿＿ ください。",
+              "detail": "Kasjer: „Proszę zapłacić tutaj”.",
+              "jp": true,
+              "answers": [
+                "はらって"
+              ],
+              "note": "W formie て końcówka う w はらう zmienia się w って. ～て ください to uprzejma prośba."
+            }
+          ]
+        },
+        {
+          "title": "Krótki komunikat w kawiarni",
+          "instruction": "Przeczytaj komunikat. Uzupełnij odpowiedź nazwą metody płatności po japońsku.",
+          "items": [
+            {
+              "prompt": "ここでは カードが つかえません。げんきんで おねがいします。",
+              "detail": "Jak zapłacisz? Wpisz brakujące słowo: ＿＿＿ で はらいます。",
+              "jp": true,
+              "answers": [
+                "げんきん"
+              ],
+              "note": "げんきん to gotówka, a partykuła で wskazuje metodę płatności. つかえません mówi tutaj, że nie można użyć karty."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji w kawiarni",
+          "instruction": "Zapisz nazwę napoju katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Kawa” → katakana",
+              "answers": [
+                "コーヒー"
+              ],
+              "note": "W コーヒー obie kreski ー wydłużają samogłoski."
+            },
+            {
+              "prompt": "水（woda）→ hiragana",
+              "jp": true,
+              "answers": [
+                "みず"
+              ],
+              "note": "Samodzielny znak 水 w znaczeniu „woda” czyta się みず."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
