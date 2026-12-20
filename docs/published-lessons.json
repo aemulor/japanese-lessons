@@ -368,6 +368,79 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-20",
+      "date": "2026-12-20",
+      "tag": "Czytanie N5",
+      "title": "Zdjęcia w muzeum",
+      "intro": "Odczytaj krótką informację przy wejściu i zapytaj, czy można robić zdjęcia.",
+      "symbol": "📷",
+      "tasks": [
+        {
+          "title": "Informacja przy wejściu",
+          "instruction": "Przeczytaj komunikat i odpowiedz po japońsku. Wystarczy nazwa miejsca.",
+          "items": [
+            {
+              "prompt": "この へやでは しゃしんを とっては いけません。ロビーでは しゃしんを とっても いいです。\nどこで しゃしんを とっても いいですか。",
+              "jp": true,
+              "answers": [
+                "ロビー",
+                "ロビーです",
+                "ロビーで",
+                "ロビーでは しゃしんを とっても いいです",
+                "ロビーで しゃしんを とっても いいです"
+              ],
+              "note": "～ては いけません oznacza zakaz, a ～ても いいです pozwolenie. ここでは／ロビーでは podkreślają różnicę między miejscami."
+            }
+          ]
+        },
+        {
+          "title": "Pytanie do pracownika",
+          "instruction": "Uzupełnij obie luki formą czasownika とります wskazaną w opisie.",
+          "items": [
+            {
+              "prompt": "ここで しゃしんを ＿＿＿ も いいですか。",
+              "detail": "„Czy mogę tutaj zrobić zdjęcie?” Użyj formy て.",
+              "jp": true,
+              "answers": [
+                "とって"
+              ],
+              "note": "とる w formie て daje とって. Dodając も いいですか, pytasz o pozwolenie."
+            },
+            {
+              "prompt": "この へやでは しゃしんを ＿＿＿ で ください。",
+              "detail": "„Proszę nie robić zdjęć w tej sali”. Użyj formy ない.",
+              "jp": true,
+              "answers": [
+                "とらない"
+              ],
+              "note": "とる należy do grupy I: przed ない końcowe る przechodzi w ら. ～ないで ください to prośba, żeby czegoś nie robić."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę urządzenia katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Aparat fotograficzny” → katakana",
+              "answers": [
+                "カメラ"
+              ],
+              "note": "カメラ to zapożyczona nazwa aparatu lub kamery."
+            },
+            {
+              "prompt": "入る（wchodzić）→ hiragana",
+              "jp": true,
+              "answers": [
+                "はいる"
+              ],
+              "note": "Cały czasownik 入る czyta się はいる. Końcowe る jest już zapisane hiraganą."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
