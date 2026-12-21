@@ -441,6 +441,78 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-21",
+      "date": "2026-12-21",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Paczka w hotelu",
+      "intro": "Zapytaj, czy można wysłać paczkę z hotelu, i sprawdź w ogłoszeniu, kiedy działa recepcja.",
+      "symbol": "📦",
+      "tasks": [
+        {
+          "title": "Rozmowa w recepcji",
+          "instruction": "Uzupełnij luki wskazanymi formami czasowników.",
+          "items": [
+            {
+              "prompt": "すみません。ここから にもつを ＿＿＿ ことが できますか。",
+              "detail": "„Przepraszam, czy można stąd wysłać paczkę?” Użyj おくります w formie słownikowej.",
+              "jp": true,
+              "answers": [
+                "おくる"
+              ],
+              "note": "Przed ことが できます używamy formy słownikowej: おくります → おくる. ここから oznacza „stąd”."
+            },
+            {
+              "prompt": "はい。ここに なまえを ＿＿＿ ください。",
+              "detail": "„Tak. Proszę wpisać tutaj imię i nazwisko”. Użyj かきます w formie て.",
+              "jp": true,
+              "answers": [
+                "かいて"
+              ],
+              "note": "かく daje かいて w formie て. W tym zdaniu ここに wskazuje miejsce na wpis."
+            }
+          ]
+        },
+        {
+          "title": "Ogłoszenie przy recepcji",
+          "instruction": "Wpisz po japońsku nazwę jedynego dnia, w którym można nadać paczkę, jeśli do wyboru masz sobotę i niedzielę.",
+          "items": [
+            {
+              "prompt": "にもつは げつようびから どようびまで おくることが できます。にちようびは フロントが やすみです。",
+              "jp": true,
+              "answers": [
+                "どようび",
+                "どようびです",
+                "どようびに",
+                "どようびに おくることが できます"
+              ],
+              "note": "げつようびから どようびまで oznacza „od poniedziałku do soboty” włącznie. W niedzielę (にちようび) recepcja jest nieczynna."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz słowo „recepcja” katakaną, a odczyt dnia tygodnia — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Recepcja hotelowa” → katakana",
+              "answers": [
+                "フロント"
+              ],
+              "note": "W hotelu フロント oznacza recepcję. Pierwsze dwa znaki to フ i ロ."
+            },
+            {
+              "prompt": "月曜日（poniedziałek）→ hiragana",
+              "jp": true,
+              "answers": [
+                "げつようび"
+              ],
+              "note": "W nazwie poniedziałku 月 czyta się げつ, a 曜日 — ようび."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
