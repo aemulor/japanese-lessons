@@ -513,6 +513,78 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-22",
+      "date": "2026-12-22",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Pranie w podróży",
+      "intro": "Odczytaj godziny otwarcia pralni i zapytaj, jak uruchomić pralkę.",
+      "symbol": "🧺",
+      "tasks": [
+        {
+          "title": "Czy pralnia jest jeszcze otwarta?",
+          "instruction": "Przeczytaj ogłoszenie i wpisz po japońsku godzinę zamknięcia wraz z określeniem pory dnia.",
+          "items": [
+            {
+              "prompt": "コインランドリーは ごぜん しちじから ごご くじまでです。\nなんじまでですか。",
+              "jp": true,
+              "answers": [
+                "ごご くじ",
+                "ごご くじまで",
+                "ごご くじまでです",
+                "ごご くじです"
+              ],
+              "note": "ごぜん to pora przed południem, ごご — po południu. ～まで wskazuje koniec przedziału: ごご くじ to 21:00."
+            }
+          ]
+        },
+        {
+          "title": "Jak uruchomić pralkę?",
+          "instruction": "Uzupełnij dialog: w pierwszej luce wpisz partykułę, w drugiej formę て od おします.",
+          "items": [
+            {
+              "prompt": "すみません。この せんたくきは どうやって つかいますか。",
+              "detail": "„Przepraszam, jak używa się tej pralki?” Uzupełnij początek instrukcji: まず、せんたくもの ＿＿＿ いれます。 („Najpierw wkłada się pranie”).",
+              "jp": true,
+              "answers": [
+                "を"
+              ],
+              "note": "を oznacza przedmiot czynności: せんたくもの to rzeczy do prania, a いれます znaczy „wkładać”."
+            },
+            {
+              "prompt": "それから、スタートボタンを ＿＿＿ ください。",
+              "detail": "„Potem proszę nacisnąć przycisk start”.",
+              "jp": true,
+              "answers": [
+                "おして"
+              ],
+              "note": "Czasownik おす w formie て daje おして. それから sygnalizuje kolejny krok."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz pierwsze słowo katakaną, a odczyt drugiego — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Start” (napis na przycisku) → katakana",
+              "answers": [
+                "スタート"
+              ],
+              "note": "Kreska ー wydłuża samogłoskę po タ."
+            },
+            {
+              "prompt": "時間（czas）→ hiragana",
+              "jp": true,
+              "answers": [
+                "じかん"
+              ],
+              "note": "W tym wyrazie 時 czytamy じ, a 間 — かん."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
