@@ -585,6 +585,76 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-23",
+      "date": "2026-12-23",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Przymiarka w sklepie",
+      "intro": "Zapytaj, czy możesz przymierzyć ubranie, i porównaj ceny dwóch rozmiarów.",
+      "symbol": "👕",
+      "tasks": [
+        {
+          "title": "Czy mogę przymierzyć?",
+          "instruction": "Uzupełnij dialog: w pierwszej luce wpisz formę て od きます („zakładać ubranie na górną część ciała”), a w drugiej partykułę miejsca.",
+          "items": [
+            {
+              "prompt": "すみません。この シャツを ＿＿＿ みても いいですか。",
+              "detail": "„Przepraszam, czy mogę przymierzyć tę koszulę?”",
+              "jp": true,
+              "answers": [
+                "きて"
+              ],
+              "note": "きます w znaczeniu „zakładać ubranie” ma formę て: きて. ～て みます oznacza „spróbować coś zrobić”, a ～ても いいですか to pytanie o pozwolenie."
+            },
+            {
+              "prompt": "はい。あちら ＿＿＿ きて みて ください。",
+              "detail": "„Tak. Proszę przymierzyć tam”.",
+              "jp": true,
+              "answers": [
+                "で"
+              ],
+              "note": "Partykuła で wskazuje miejsce czynności. あちら to uprzejme „tam”."
+            }
+          ]
+        },
+        {
+          "title": "Porównaj ceny",
+          "instruction": "Przeczytaj etykietę. Wpisz po japońsku tylko cenę tańszego rozmiaru, słownie i z jednostką.",
+          "items": [
+            {
+              "prompt": "おおきい シャツ：さんぜんえん\nちいさい シャツ：にせんえん\nやすい ほうは いくらですか。",
+              "jp": true,
+              "answers": [
+                "にせんえん",
+                "にせんえんです"
+              ],
+              "note": "やすい ほう to „tańsza z dwóch opcji”. にせんえん to 2000 jenów, a さんぜんえん to 3000 jenów."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę ubrania katakaną, a odczyt przymiotnika — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Koszula” (zapożyczenie) → katakana",
+              "answers": [
+                "シャツ"
+              ],
+              "note": "W シャツ małe ャ łączy się z シ. Końcowe ツ jest pełnej wielkości."
+            },
+            {
+              "prompt": "小さい（mały）→ hiragana",
+              "jp": true,
+              "answers": [
+                "ちいさい"
+              ],
+              "note": "W 小さい znak 小 czytamy ちい. Zwróć uwagę na dwa kolejne dźwięki z samogłoską い: ち・い."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
