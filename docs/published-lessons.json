@@ -655,6 +655,80 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-24",
+      "date": "2026-12-24",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Zaproszenie na świąteczną kolację",
+      "intro": "Przeczytaj wiadomość od znajomego i odpowiedz na zaproszenie.",
+      "symbol": "🎄",
+      "tasks": [
+        {
+          "title": "Wiadomość od znajomego",
+          "instruction": "Przeczytaj wiadomość. Wpisz po japońsku godzinę spotkania wraz z określeniem pory dnia.",
+          "items": [
+            {
+              "prompt": "あしたの よる、うちで クリスマスパーティーを します。ごご ろくじに きて ください。\nなんじに いきますか。",
+              "jp": true,
+              "answers": [
+                "ごご ろくじ",
+                "ごご ろくじに",
+                "ごご ろくじです",
+                "ごご ろくじに いきます"
+              ],
+              "note": "ごご ろくじ to 18:00. Partykuła に wskazuje konkretną godzinę. Gospodarz mówi きて ください („proszę przyjść”), a gość może odpowiedzieć いきます („przyjdę”, dosłownie „pójdę”)."
+            }
+          ]
+        },
+        {
+          "title": "Co przynieść?",
+          "instruction": "Uzupełnij dialog: użyj formy て od もって いきます oraz zwrotu „nie trzeba” od かいます.",
+          "items": [
+            {
+              "prompt": "ケーキを ＿＿＿ も いいですか。",
+              "detail": "„Czy mogę przynieść ciasto?”",
+              "jp": true,
+              "answers": [
+                "もって いって"
+              ],
+              "note": "もって いく oznacza zabrać coś ze sobą w miejsce, do którego idziesz. Wyjątkowa forma て od いく to いって. ～ても いいですか służy do pytania o pozwolenie."
+            },
+            {
+              "prompt": "ケーキは もう あります。＿＿＿ も いいです。",
+              "detail": "„Ciasto już jest. Nie musisz go kupować”. Wpisz formę kończącą się na なくて.",
+              "jp": true,
+              "answers": [
+                "かわなくて"
+              ],
+              "note": "かう → かわない. W zwrocie „nie trzeba” końcowe い zmienia się w く: かわなくても いいです."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę ciasta katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Ciasto” (z angielskiego „cake”) → katakana",
+              "answers": [
+                "ケーキ"
+              ],
+              "note": "Kreska ー wydłuża samogłoskę po ケ."
+            },
+            {
+              "prompt": "明日（jutro）→ hiragana",
+              "jp": true,
+              "answers": [
+                "あした",
+                "あす",
+                "みょうにち"
+              ],
+              "note": "W codziennej rozmowie najczęściej usłyszysz あした. あす i bardziej formalne みょうにち również oznaczają „jutro”."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
