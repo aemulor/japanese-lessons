@@ -729,6 +729,78 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-25",
+      "date": "2026-12-25",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Świąteczny seans",
+      "intro": "Kup dwa bilety do kina i sprawdź, z którego seansu możesz skorzystać.",
+      "symbol": "🎬",
+      "tasks": [
+        {
+          "title": "Przy kasie kina",
+          "instruction": "Uzupełnij dialog: w pierwszej luce policz bilety, a w drugiej wpisz formę て od まちます.",
+          "items": [
+            {
+              "prompt": "すみません。この えいがの チケットを ＿＿＿ ください。",
+              "detail": "Poproś o dwa bilety.",
+              "jp": true,
+              "answers": [
+                "にまい"
+              ],
+              "note": "Bilety liczymy za pomocą ～まい. Dwa bilety to にまい."
+            },
+            {
+              "prompt": "はい。ここで すこし ＿＿＿ ください。",
+              "detail": "Kasjer: „Proszę tu chwilę poczekać”.",
+              "jp": true,
+              "answers": [
+                "まって"
+              ],
+              "note": "まちます → まつ → まって. Końcówka つ w formie て daje って."
+            }
+          ]
+        },
+        {
+          "title": "Który seans wybierzesz?",
+          "instruction": "Przeczytaj informację przy kasie. Wpisz po japońsku godzinę seansu, na który są jeszcze bilety, wraz z porą dnia.",
+          "items": [
+            {
+              "prompt": "ごご さんじの チケットは もう ありません。ごご ろくじの チケットは まだ あります。",
+              "jp": true,
+              "answers": [
+                "ごご ろくじ",
+                "ごご ろくじです",
+                "ごご ろくじの えいが",
+                "ごご ろくじの えいがです"
+              ],
+              "note": "もう ありません znaczy „już nie ma”, a まだ あります — „jeszcze są”. ごご ろくじ to 18:00."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę przekąski katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Popcorn” → katakana",
+              "answers": [
+                "ポップコーン"
+              ],
+              "note": "W ポップコーン małe ッ podwaja następną spółgłoskę, a ー wydłuża samogłoskę po コ."
+            },
+            {
+              "prompt": "午後（po południu）→ hiragana",
+              "jp": true,
+              "answers": [
+                "ごご"
+              ],
+              "note": "W 午後 oba znaki czytamy ご. 午後 stawiamy przed godziną."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
