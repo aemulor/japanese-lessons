@@ -801,6 +801,76 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-26",
+      "date": "2026-12-26",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Autobus do ogrodu",
+      "intro": "Sprawdź, gdzie wsiąść i wysiąść. Przećwicz różnicę między のります a おります.",
+      "symbol": "🚌",
+      "tasks": [
+        {
+          "title": "Wsiadasz i wysiadasz",
+          "instruction": "Uzupełnij dialog: w pierwszej luce wpisz formę słownikową od のります, a w drugiej formę て od おります.",
+          "items": [
+            {
+              "prompt": "バスに ＿＿＿ まえに、きっぷを かいますか。",
+              "detail": "„Czy kupuje się bilet przed wejściem do autobusu?”",
+              "jp": true,
+              "answers": [
+                "のる"
+              ],
+              "note": "Przed まえに („zanim”) używamy formy słownikowej. W zwrocie バスに のる partykuła に wskazuje pojazd, do którego wsiadamy."
+            },
+            {
+              "prompt": "つぎの バスていで ＿＿＿ ください。",
+              "detail": "„Proszę wysiąść na następnym przystanku”.",
+              "jp": true,
+              "answers": [
+                "おりて"
+              ],
+              "note": "おりる jest czasownikiem grupy II: zamieniamy る na て. Partykuła で wskazuje przystanek, na którym wysiadamy."
+            }
+          ]
+        },
+        {
+          "title": "Wybierz przystanek",
+          "instruction": "Odczytaj tablicę. Wpisz po japońsku numer przystanku, z którego odjeżdża autobus do ogrodu.",
+          "items": [
+            {
+              "prompt": "いちばん：えきへ いく バス\nにばん：こうえんへ いく バス\nさんばん：びじゅつかんへ いく バス\nこうえんへ いく バスは なんばんですか。",
+              "jp": true,
+              "answers": [
+                "にばん",
+                "にばんです"
+              ],
+              "note": "こうえん to park lub ogród publiczny. Na tablicy numery oznaczamy przez ～ばん: にばん to numer dwa."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę pojazdu katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Autobus” → katakana",
+              "answers": [
+                "バス"
+              ],
+              "note": "Dwie kreski przy ハ zmieniają znak na バ."
+            },
+            {
+              "prompt": "出口（wyjście）→ hiragana",
+              "jp": true,
+              "answers": [
+                "でぐち"
+              ],
+              "note": "W tym wyrazie 出 czytamy で, a 口 zmienia się z くち na ぐち."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
