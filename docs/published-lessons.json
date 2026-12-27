@@ -871,6 +871,97 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-27",
+      "date": "2026-12-27",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Pamiątki z wyjazdu",
+      "intro": "Przeczytaj ofertę sklepu i poćwicz opisywanie pamiątek: kto je wybrał i kiedy je kupiono.",
+      "symbol": "🎁",
+      "tasks": [
+        {
+          "title": "Zestawy pocztówek",
+          "instruction": "Przeczytaj ofertę. Wpisz po japońsku cenę zestawu trzech pocztówek.",
+          "items": [
+            {
+              "prompt": "はがき いちまい：ひゃくえん\nはがき さんまいの セット：にひゃくごじゅうえん",
+              "jp": true,
+              "answers": [
+                "にひゃくごじゅうえん",
+                "にひゃくごじゅうえんです"
+              ],
+              "note": "さんまい to trzy płaskie przedmioty, tutaj pocztówki. Zestaw kosztuje 250 jenów."
+            }
+          ]
+        },
+        {
+          "title": "Przy kasie",
+          "instruction": "Uzupełnij lukę formą て od みせます.",
+          "items": [
+            {
+              "prompt": "すみません。その マグカップを ＿＿＿ ください。",
+              "detail": "„Przepraszam, proszę mi pokazać tamten kubek”.",
+              "jp": true,
+              "answers": [
+                "みせて"
+              ],
+              "note": "みせる jest czasownikiem grupy II: w formie て zamieniamy る na て. みせて ください to prośba o pokazanie czegoś."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Wpisz formę prostą przeszłą (た) od かいます.",
+          "items": [
+            {
+              "prompt": "これは きのう ＿＿＿ はがきです。",
+              "detail": "„To pocztówka, którą kupiłam wczoraj”.",
+              "jp": true,
+              "answers": [
+                "かった"
+              ],
+              "note": "かう → かった. Całe きのう かった stoi przed はがき i mówi, o którą pocztówkę chodzi."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot w części opisującej rzeczownik.",
+          "items": [
+            {
+              "prompt": "マグカップ ／ えらんだ ／ ともだち",
+              "detail": "„Kubek, który wybrał znajomy”. Wpisz całą frazę.",
+              "jp": true,
+              "answers": [
+                "ともだちが えらんだ マグカップ"
+              ],
+              "note": "Znajomy jest podmiotem czasownika えらんだ, więc oznaczamy go が. Cały opis ともだちが えらんだ stoi przed マグカップ."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz zapożyczenie katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Prezent” (zapożyczenie) → katakana",
+              "answers": [
+                "プレゼント"
+              ],
+              "note": "Kółeczko zmienia フ w プ, a dwie kreski zmieniają セ w ゼ."
+            },
+            {
+              "prompt": "店（sklep）→ hiragana",
+              "jp": true,
+              "answers": [
+                "みせ"
+              ],
+              "note": "W codziennym użyciu samodzielny wyraz 店 czyta się みせ. Odczyt てん występuje m.in. w nazwach sklepów i złożeniach."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
