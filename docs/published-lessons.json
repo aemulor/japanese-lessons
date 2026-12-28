@@ -962,6 +962,97 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-28",
+      "date": "2026-12-28",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Wypożyczanie książek",
+      "intro": "Sprawdź, co można wypożyczyć, i opisz książkę, którą ktoś polecił.",
+      "symbol": "本",
+      "tasks": [
+        {
+          "title": "Zasady w bibliotece",
+          "instruction": "Przeczytaj informację. Wpisz po japońsku nazwę rzeczy, którą wolno zabrać do domu.",
+          "items": [
+            {
+              "prompt": "ほんは うちへ もって かえっても いいです。ざっしは としょかんで よんで ください。うちへ もって かえらないで ください。",
+              "jp": true,
+              "answers": [
+                "ほん",
+                "ほんです"
+              ],
+              "note": "ほん to książka, a ざっし to czasopismo. ～ても いいです daje pozwolenie, natomiast ～ないで ください to prośba, żeby czegoś nie robić."
+            }
+          ]
+        },
+        {
+          "title": "Przy stanowisku wypożyczeń",
+          "instruction": "Uzupełnij lukę liczbą z klasyfikatorem ～さつ, używanym do liczenia książek i czasopism.",
+          "items": [
+            {
+              "prompt": "すみません。ほんを ＿＿＿ かりても いいですか。",
+              "detail": "„Przepraszam, czy mogę wypożyczyć dwie książki?”",
+              "jp": true,
+              "answers": [
+                "にさつ"
+              ],
+              "note": "にさつ to dwie książki. Jedna to いっさつ, z małym っ. かりても いいですか to pytanie o pozwolenie na wypożyczenie."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Wpisz prostą formę przeczącą (ない) od よみます.",
+          "items": [
+            {
+              "prompt": "これは わたしが ふだん ＿＿＿ ざっしです。",
+              "detail": "„To czasopismo, którego zwykle nie czytam”.",
+              "jp": true,
+              "answers": [
+                "よまない"
+              ],
+              "note": "よむ → よまない. Cały opis わたしが ふだん よまない stoi przed ざっし i mówi, o które czasopismo chodzi."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot w opisie.",
+          "items": [
+            {
+              "prompt": "ほん ／ すすめた ／ せんせい",
+              "detail": "„Książka, którą polecił nauczyciel”.",
+              "jp": true,
+              "answers": [
+                "せんせいが すすめた ほん"
+              ],
+              "note": "Nauczyciel jest podmiotem czasownika すすめた („polecił”), więc w tym opisie używamy が. Cały opis stoi przed ほん."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz zapożyczenie katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Kopia” (zapożyczenie) → katakana",
+              "answers": [
+                "コピー"
+              ],
+              "note": "Kreska ー wydłuża samogłoskę po ピ. Kółeczko przy ヒ zmienia znak w ピ."
+            },
+            {
+              "prompt": "読む（czytać）→ hiragana",
+              "jp": true,
+              "answers": [
+                "よむ"
+              ],
+              "note": "Znak 読 w tym czasowniku czytamy よ, a końcowe む jest już zapisane hiraganą."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
