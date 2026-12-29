@@ -1053,6 +1053,108 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-29",
+      "date": "2026-12-29",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Gdzie się spotykamy?",
+      "intro": "Ustal miejsce i godzinę spotkania oraz opisz kawiarnię za pomocą krótkiego zdania.",
+      "symbol": "🗺️",
+      "tasks": [
+        {
+          "title": "Zaproponuj miejsce spotkania",
+          "instruction": "Uzupełnij dialog: w pierwszej luce wpisz partykułę miejsca czynności, w drugiej formę て od まちます.",
+          "items": [
+            {
+              "prompt": "えきの まえ ＿＿＿ あいませんか。",
+              "detail": "„Może spotkamy się przed stacją?”",
+              "jp": true,
+              "answers": [
+                "で"
+              ],
+              "note": "で wskazuje miejsce, w którym coś robimy. ～ませんか to uprzejma propozycja."
+            },
+            {
+              "prompt": "いいですね。えきの まえで ＿＿＿ ください。",
+              "detail": "„Dobry pomysł. Poczekaj przed stacją”.",
+              "jp": true,
+              "answers": [
+                "まって"
+              ],
+              "note": "まちます → まつ → まって. Forma て + ください to prośba."
+            }
+          ]
+        },
+        {
+          "title": "Zmiana planów",
+          "instruction": "Przeczytaj wiadomość i wpisz po japońsku nową godzinę spotkania, razem z porą dnia.",
+          "items": [
+            {
+              "prompt": "すみません。ごご にじは ちょっと……。ごご さんじに えきの まえで あいましょう。",
+              "jp": true,
+              "answers": [
+                "ごご さんじ",
+                "ごご さんじに",
+                "ごご さんじです",
+                "ごご さんじに あいます"
+              ],
+              "note": "ごご さんじ to 15:00. Niedokończone ごご にじは ちょっと…… sygnalizuje tutaj, że 14:00 nie pasuje."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Wpisz formę słownikową od あいます.",
+          "items": [
+            {
+              "prompt": "ここは あした ともだちに ＿＿＿ ばしょです。",
+              "detail": "„To miejsce, w którym jutro spotkam się ze znajomym”.",
+              "jp": true,
+              "answers": [
+                "あう"
+              ],
+              "note": "あいます → あう. Opis あした ともだちに あう stoi bezpośrednio przed ばしょ („miejsce”)."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot w opisie.",
+          "items": [
+            {
+              "prompt": "はたらいている ／ カフェ ／ あね",
+              "detail": "„Kawiarnia, w której pracuje moja starsza siostra”.",
+              "jp": true,
+              "answers": [
+                "あねが はたらいている カフェ"
+              ],
+              "note": "あね („moja starsza siostra”) jest podmiotem czasownika, więc w tym opisie używamy が. Cały opis あねが はたらいている stoi przed カフェ."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę miejsca katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Restauracja” (zapożyczenie) → katakana",
+              "answers": [
+                "レストラン"
+              ],
+              "note": "レストラン składa się z pięciu znaków: レ・ス・ト・ラ・ン."
+            },
+            {
+              "prompt": "駅前（okolica przed stacją）→ hiragana",
+              "jp": true,
+              "answers": [
+                "えきまえ"
+              ],
+              "note": "駅 czytamy えき, a 前 w tym wyrazie — まえ."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
