@@ -1155,6 +1155,99 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-30",
+      "date": "2026-12-30",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Prysznic przed śniadaniem",
+      "intro": "Sprawdź godziny śniadania w hotelu i przećwicz opisywanie pokoju oraz ręcznika.",
+      "symbol": "🚿",
+      "tasks": [
+        {
+          "title": "Poranek w hotelu",
+          "instruction": "Uzupełnij lukę formą słownikową od あびます.",
+          "items": [
+            {
+              "prompt": "あさごはんを たべる まえに、シャワーを ＿＿＿ ことが できますか。",
+              "detail": "„Czy mogę wziąć prysznic przed śniadaniem?”",
+              "jp": true,
+              "answers": [
+                "あびる"
+              ],
+              "note": "シャワーを あびる oznacza „wziąć prysznic”. Przed ことが できます używamy formy słownikowej. W tym zdaniu たべる まえに znaczy „przed jedzeniem”."
+            }
+          ]
+        },
+        {
+          "title": "Informacja przy jadalni",
+          "instruction": "Przeczytaj ogłoszenie i wpisz po japońsku godzinę, od której można zjeść śniadanie. Podaj też porę dnia.",
+          "items": [
+            {
+              "prompt": "あさごはんは ごぜん しちじから くじまでです。しょくどうは にかいです。",
+              "jp": true,
+              "answers": [
+                "ごぜん しちじ",
+                "ごぜん しちじから",
+                "ごぜん しちじです",
+                "ごぜん しちじからです"
+              ],
+              "note": "ごぜん しちじ to 7:00 rano. から wskazuje początek przedziału, a まで — jego koniec. にかい oznacza drugą kondygnację, czyli pierwsze piętro w polskiej numeracji."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Wpisz formę prostą przeszłą (た) od とまります („nocować”).",
+          "items": [
+            {
+              "prompt": "ここは きのう ＿＿＿ へやです。",
+              "detail": "„To pokój, w którym wczoraj nocowałam”.",
+              "jp": true,
+              "answers": [
+                "とまった"
+              ],
+              "note": "とまります → とまる → とまった. Opis きのう とまった stoi przed rzeczownikiem へや („pokój”)."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot w opisie.",
+          "items": [
+            {
+              "prompt": "タオル ／ つかった ／ ともだち",
+              "detail": "„Ręcznik, którego użył znajomy”.",
+              "jp": true,
+              "answers": [
+                "ともだちが つかった タオル"
+              ],
+              "note": "ともだち jest podmiotem czasownika つかった, więc oznaczamy go が. Cały opis ともだちが つかった stoi przed タオル."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz zapożyczenie katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Szampon” → katakana",
+              "answers": [
+                "シャンプー"
+              ],
+              "note": "Małe ャ łączy się z シ. Kreska ー wydłuża samogłoskę po プ."
+            },
+            {
+              "prompt": "朝（rano）→ hiragana",
+              "jp": true,
+              "answers": [
+                "あさ"
+              ],
+              "note": "Samodzielny wyraz 朝 w znaczeniu „rano” czytamy あさ."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
