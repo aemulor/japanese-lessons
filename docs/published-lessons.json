@@ -1248,6 +1248,100 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2026-12-31",
+      "date": "2026-12-31",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Sylwestrowa kolacja z przyjaciółmi",
+      "intro": "Odczytaj krótką wiadomość o kolacji i przećwicz opisywanie jedzenia oraz napojów.",
+      "symbol": "🍜",
+      "tasks": [
+        {
+          "title": "Gdzie jemy kolację?",
+          "instruction": "Przeczytaj wiadomość. Wpisz po japońsku nazwę miejsca, w którym odbędzie się kolacja.",
+          "items": [
+            {
+              "prompt": "きょうの よるは レストランへ いきません。ともだちの うちで ばんごはんを たべます。",
+              "jp": true,
+              "answers": [
+                "ともだちの うち",
+                "ともだちの うちです",
+                "ともだちの うちで",
+                "ともだちの うちで たべます",
+                "ともだちの うちで ばんごはんを たべます"
+              ],
+              "note": "いきません to uprzejme przeczenie: „nie pójdziemy”. Partykuła で wskazuje, gdzie odbędzie się kolacja: u znajomego."
+            }
+          ]
+        },
+        {
+          "title": "Przy stole",
+          "instruction": "Uzupełnij prośbę o podanie wody. Użyj klasyfikatora do butelek.",
+          "items": [
+            {
+              "prompt": "すみません。みずを ＿＿＿ ください。",
+              "detail": "„Przepraszam, poproszę trzy butelki wody”. Wpisz tylko liczbę z klasyfikatorem.",
+              "jp": true,
+              "answers": [
+                "さんぼん"
+              ],
+              "note": "Butelki liczymy z ～ほん. Przy trzech wymawiamy さんぼん, z ぼ, a nie ほ."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Uzupełnij lukę prostą formą przeczącą (ない) od たべます.",
+          "items": [
+            {
+              "prompt": "これは わたしが ふだん ＿＿＿ りょうりです。",
+              "detail": "„To danie, którego zwykle nie jem”.",
+              "jp": true,
+              "answers": [
+                "たべない"
+              ],
+              "note": "たべる → たべない. Opis わたしが ふだん たべない stoi przed りょうり i mówi, o jakie danie chodzi."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot w opisie.",
+          "items": [
+            {
+              "prompt": "ジュース ／ ともだち ／ もって きた",
+              "detail": "„Sok, który przyniósł znajomy”.",
+              "jp": true,
+              "answers": [
+                "ともだちが もって きた ジュース"
+              ],
+              "note": "ともだち jest podmiotem czasownika もって きた, więc w tym opisie używamy が. Cały opis stoi przed ジュース. もって きた to prosta forma przeszła od もって くる („przynieść”)."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Zapisz nazwę napoju katakaną, a odczyt wyrazu zapisanego kanji — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Herbata” (z angielskiego tea, np. na etykiecie) → katakana",
+              "answers": [
+                "ティー"
+              ],
+              "note": "テ i małe ィ tworzą dźwięk ティ. Kreska ー wydłuża samogłoskę."
+            },
+            {
+              "prompt": "年（rok, jako samodzielny wyraz）→ hiragana",
+              "jp": true,
+              "answers": [
+                "とし"
+              ],
+              "note": "Samodzielne 年 w znaczeniu „rok” czytamy とし. Po liczbie, gdy podajemy rok, może mieć odczyt ねん."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
