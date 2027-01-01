@@ -1342,6 +1342,102 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2027-01-01",
+      "date": "2027-01-01",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Noworoczny spacer",
+      "intro": "Odczytaj plan noworocznego spaceru i opisz miejsca, do których wybierają się znajomi.",
+      "symbol": "⛩️",
+      "tasks": [
+        {
+          "title": "Plan na pierwszy dzień roku",
+          "instruction": "Przeczytaj wiadomość i wpisz po japońsku nazwę miejsca, do którego znajomi pójdą najpierw.",
+          "items": [
+            {
+              "prompt": "あさ、じんじゃへ いきます。それから、こうえんを さんぽします。さいしょに どこへ いきますか。",
+              "detail": "Podpowiedź: じんじゃ — chram shintō; さいしょに — najpierw.",
+              "jp": true,
+              "answers": [
+                "じんじゃ",
+                "じんじゃです",
+                "じんじゃへ",
+                "じんじゃに",
+                "じんじゃへ いきます",
+                "じんじゃに いきます"
+              ],
+              "note": "それから oznacza „potem”, więc spacer po parku jest drugim punktem planu. へ wskazuje kierunek ruchu."
+            }
+          ]
+        },
+        {
+          "title": "Prośba o drogę",
+          "instruction": "Uzupełnij lukę formą て od まがります („skręcać”).",
+          "items": [
+            {
+              "prompt": "つぎの かどを ひだりに ＿＿＿ ください。",
+              "detail": "„Proszę skręcić w lewo na następnym rogu”.",
+              "jp": true,
+              "answers": [
+                "まがって"
+              ],
+              "note": "まがります → まがる → まがって. ひだりに oznacza „w lewo”, a ～て ください to uprzejma prośba."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Wpisz formę słownikową od いきます.",
+          "items": [
+            {
+              "prompt": "ここは あした ＿＿＿ じんじゃです。",
+              "detail": "„To chram, do którego jutro pójdziemy”.",
+              "jp": true,
+              "answers": [
+                "いく"
+              ],
+              "note": "Używamy formy prostej いく, nie uprzejmej いきます. Opis あした いく stoi bezpośrednio przed じんじゃ."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot w opisie.",
+          "items": [
+            {
+              "prompt": "しゃしん ／ いもうと ／ とった",
+              "detail": "„Zdjęcie, które zrobiła moja młodsza siostra”.",
+              "jp": true,
+              "answers": [
+                "いもうとが とった しゃしん"
+              ],
+              "note": "いもうと jest podmiotem czasownika とった, więc w tym opisie używamy が. Cały opis いもうとが とった stoi przed しゃしん."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Pierwszy wyraz zapisz katakaną, a odczyt drugiego — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Mapa” (z angielskiego „map”) → katakana",
+              "answers": [
+                "マップ"
+              ],
+              "note": "Małe ッ w マップ podwaja następną spółgłoskę. Kółeczko przy フ daje プ."
+            },
+            {
+              "prompt": "左（lewa strona）→ hiragana",
+              "jp": true,
+              "answers": [
+                "ひだり"
+              ],
+              "note": "Samodzielny wyraz 左 czytamy ひだり. W zwrocie 左に曲がる oznacza „skręcić w lewo”."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
