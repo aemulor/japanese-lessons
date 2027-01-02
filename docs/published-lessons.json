@@ -1438,6 +1438,99 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lekcja-2027-01-02",
+      "date": "2027-01-02",
+      "tag": "Gramatyka i czytanie N5",
+      "title": "Poranny bieg w parku",
+      "intro": "Rozróżnij bieganie i chodzenie, a potem opisz buty i park za pomocą krótkich zdań.",
+      "symbol": "👟",
+      "tasks": [
+        {
+          "title": "Zanim zaczniesz biec",
+          "instruction": "Uzupełnij lukę formą て od あるきます („iść pieszo”).",
+          "items": [
+            {
+              "prompt": "まず ごふん ＿＿＿ ください。それから、はしります。",
+              "detail": "„Najpierw proszę iść przez pięć minut. Potem pobiegniemy”.",
+              "jp": true,
+              "answers": [
+                "あるいて"
+              ],
+              "note": "あるきます → あるく → あるいて. それから znaczy „potem”, a はしります — „biec”."
+            }
+          ]
+        },
+        {
+          "title": "Jaki jest plan na deszcz?",
+          "instruction": "Przeczytaj wiadomość i podaj po japońsku miejsce spotkania.",
+          "items": [
+            {
+              "prompt": "きょうは あめです。こうえんでは はしりません。ジムの まえで あいましょう。",
+              "jp": true,
+              "answers": [
+                "ジムの まえ",
+                "ジムの まえです",
+                "ジムの まえで",
+                "ジムの まえで あいます"
+              ],
+              "note": "はしりません to uprzejme „nie biegniemy”. Spotkanie jest przed siłownią: ジムの まえ. Partykuła で wskazuje miejsce spotkania."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Uzupełnij formę",
+          "instruction": "Wpisz formę słownikową od はきます („zakładać buty”).",
+          "items": [
+            {
+              "prompt": "これは ランニングで ＿＿＿ くつです。",
+              "detail": "„To buty, które zakładam do biegania”.",
+              "jp": true,
+              "answers": [
+                "はく"
+              ],
+              "note": "Forma prosta はく stoi przed くつ. Cały fragment ランニングで はく opisuje, kiedy używa się tych butów."
+            }
+          ]
+        },
+        {
+          "title": "Rozdział 22 · Ułóż frazę",
+          "instruction": "Ułóż wszystkie elementy w jedną frazę. Dodaj partykułę oznaczającą podmiot krótkiego opisu.",
+          "items": [
+            {
+              "prompt": "こうえん ／ はしる ／ ともだち",
+              "detail": "„Park, w którym biega mój znajomy”.",
+              "jp": true,
+              "answers": [
+                "ともだちが はしる こうえん"
+              ],
+              "note": "ともだち jest podmiotem czasownika はしる („biegać”), dlatego w tym opisie używamy が. Cały opis stoi przed こうえん."
+            }
+          ]
+        },
+        {
+          "title": "Katakana i kanji",
+          "instruction": "Pierwsze słowo zapisz katakaną, a odczyt drugiego — hiraganą.",
+          "items": [
+            {
+              "prompt": "„Buty sportowe” (z angielskiego „sneakers”) → katakana",
+              "answers": [
+                "スニーカー"
+              ],
+              "note": "W スニーカー są dwie kreski ー: po ニ oraz po カ."
+            },
+            {
+              "prompt": "走る（biegać）→ hiragana",
+              "jp": true,
+              "answers": [
+                "はしる"
+              ],
+              "note": "走る czytamy はしる. Nie myl go z あるく, czyli „iść pieszo”."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
